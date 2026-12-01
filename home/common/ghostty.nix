@@ -2,7 +2,7 @@
   programs.ghostty = {
     enable = true;
     enableFishIntegration = true;
-    themes = {
+    themes = rec {
       vscode = {
         palette = [
           "0=#1f1f1f"
@@ -26,9 +26,10 @@
         foreground = "d4d4d4";
         cursor-color = "d4d4d4";
       };
+      vscode-dark = vscode;
     };
     settings = {
-      theme = "vscode";
+      theme = "dark:vscode-dark,light:vscode";
       background-opacity = 0.9;
       background-opacity-cells = true;
       bell-features = "border";
